@@ -30,7 +30,11 @@ This repository serves as a portfolio showcase for the project. The game's full 
 
 📸 Screenshots
 
-Gameplay screenshots will be added here.
+![Tarocalypse Screenshot 1](1798497230248.jpg)
+
+![Tarocalypse Screenshot 2](mXivxO.png)
+
+![Tarocalypse Screenshot 3](7mlMbe.jpg)
 
 🔗 Links
 
